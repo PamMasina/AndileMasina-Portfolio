@@ -1,17 +1,12 @@
 
-:root{
+:root{color-scheme:light;
   --paper:#f4f7f6; --card:#ffffff; --ink:#12222a; --muted:#4b5f68; --line:#d3dedf;
   --teal:#0b6877; --teal-soft:#e0f0f2; --amber:#f0b43c; --coral:#d9573f; --green:#2f8f5b;
   --head:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body:"Source Serif 4", Georgia, "Times New Roman", serif;
   --r:10px;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --paper:#0d191e; --card:#14252c; --ink:#e7f0f0; --muted:#9fb5bb; --line:#27414a;
-    --teal:#5cc3d3; --teal-soft:#16343b; --amber:#f2c05a; --coral:#ef806b; --green:#58c28a;
-  }
-}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
@@ -76,7 +71,7 @@ td:first-child{min-width:7em}
 /* project artefacts as board cards */
 .project>h2{background:var(--teal);color:#fff;padding:18px 22px;border-radius:var(--r);margin:0 0 20px}
 :root[data-theme="dark"] .project>h2{color:#0d191e}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .project>h2{color:#0d191e}}
+
 #careconnect-section>h2{background:var(--coral)}
 .artefact{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--amber);border-radius:var(--r);padding:8px 24px 18px;margin:22px 0}
 #careconnect-section .artefact{border-top-color:var(--coral)}
@@ -95,7 +90,7 @@ video{width:100%;max-width:640px;border-radius:var(--r);background:#000}
 
 /* multi-page additions */
 .nav a[aria-current=page]{background:var(--teal);color:#fff}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .nav a[aria-current=page]{color:#0d191e}}
+
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .herogrid{display:grid;grid-template-columns:240px 1fr;gap:36px;align-items:center}
 .me{width:240px;height:240px;object-fit:cover;border-radius:50%;border:6px solid var(--card);box-shadow:0 0 0 3px var(--amber);display:block}
@@ -130,3 +125,7 @@ video{width:100%;max-width:640px;border-radius:var(--r);background:#000}
 .docs h4{font:700 1.05rem var(--head);margin:0 0 10px}
 img.doc{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:7px;background:#fff;margin:0 0 14px}
 html{scroll-behavior:auto}
+
+.tablewrap,.tablewrap table,.tablewrap tr,.tablewrap td{background:#ffffff !important;color:#12222a !important}
+.tablewrap th{background:#e0f0f2 !important;color:#12222a !important}
+.artefact .tablewrap,.artefact .tablewrap td{background:#ffffff !important}
