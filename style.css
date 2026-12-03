@@ -129,3 +129,42 @@ html{scroll-behavior:auto}
 .tablewrap,.tablewrap table,.tablewrap tr,.tablewrap td{background:#ffffff !important;color:#12222a !important}
 .tablewrap th{background:#e0f0f2 !important;color:#12222a !important}
 .artefact .tablewrap,.artefact .tablewrap td{background:#ffffff !important}
+
+/* ===== design v2 ===== */
+body{background:#eef3f3}
+.hero{background:linear-gradient(135deg,#08505c 0%,#0b6877 60%,#14899a 100%);color:#fff;padding:64px 0 56px;margin-bottom:8px}
+.hero h1{color:#fff;font-size:clamp(2.8rem,8vw,5.2rem)}
+.hero .lede{color:#d6eef1;font-size:1.25rem}
+.me{width:260px;height:260px;border:6px solid #fff;box-shadow:0 0 0 5px #f0b43c,0 18px 40px rgba(0,0,0,.28)}
+.herogrid{grid-template-columns:260px 1fr;gap:44px}
+.hero .contact{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0}
+.hero .contact span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;padding:6px 14px;border-radius:999px;font:500 .92rem var(--head)}
+.block{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0 0 28px;margin:26px 0;overflow:hidden}
+.block>*:not(.sechead){margin-left:30px;margin-right:30px}
+.block>.tablewrap{margin-left:30px;margin-right:30px}
+.sechead{background:#0b6877;color:#fff;padding:28px 30px 22px;margin:0 0 24px !important}
+.sechead h1{color:#fff;margin:0 0 6px}
+.sechead .lede{color:#d6eef1;margin:0}
+#cv .sechead{background:#0b6877}
+#interview .sechead{background:#c98a0f}
+#github-pages .sechead{background:#2f8f5b}
+#handyhub .sechead{background:#b87c0a}
+#careconnect .sechead{background:#c4472f}
+#reflection .sechead{background:#2f8f5b}
+.divider{margin:36px 0 10px}
+.divider span{font-size:1.1rem;padding:8px 24px}
+.wil-intro{padding:26px 0 18px;border:0;background:transparent}
+.block.project{border-top:1px solid var(--line)}
+.project>h2{background:#f4f7f6;color:var(--ink);border-left:6px solid #b87c0a;padding:14px 18px;margin-bottom:18px;font-size:1.25rem}
+#careconnect .project>h2,#careconnect>h2{border-left-color:#c4472f}
+.artefact{background:#f7fafa;border:1px solid var(--line);border-top:0;border-left:8px solid #f0b43c;border-radius:12px;padding:6px 26px 18px;margin:26px 30px}
+#careconnect .artefact{border-left-color:#c4472f}
+.artefact h3{font-size:1.35rem;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:18px 0 14px}
+.docs{background:#dfe6e8;border-radius:12px;padding:16px;margin:20px 0 26px}
+.docs h4{margin:0 0 12px}
+img.doc{border:0;border-radius:4px;box-shadow:0 6px 18px rgba(0,0,0,.18);margin:0}
+.proof{margin:26px 30px;border-top:0;border-left:8px solid var(--teal)}
+.proof img{box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.tablewrap{box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.tablewrap th{font-size:.95rem}
+@media (max-width:700px){.herogrid{grid-template-columns:1fr}.me{width:170px;height:170px}.block>*:not(.sechead),.block>.tablewrap{margin-left:16px;margin-right:16px}.artefact,.proof{margin:20px 12px;padding:4px 14px 14px}.sechead{padding:22px 16px 16px}}
