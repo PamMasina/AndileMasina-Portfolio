@@ -122,3 +122,11 @@ video{width:100%;max-width:640px;border-radius:var(--r);background:#000}
 .proof{background:var(--card);border:1px solid var(--line);border-top:6px solid var(--teal);border-radius:var(--r);padding:8px 24px 18px;margin:22px 0}
 .proof img{border:1px solid var(--line);border-radius:7px;display:block;margin:10px 0}
 @media (max-width:600px){.proof{padding:4px 14px 14px}}
+
+.sechead h1{font:800 clamp(2rem,6vw,3.2rem)/1.05 var(--head);letter-spacing:-.025em;margin:0 0 8px}
+.sechead .lede{color:var(--muted);margin:0 0 20px}
+.url{overflow-wrap:anywhere;color:var(--muted);font-size:.92em}
+.docs{margin:18px 0 24px}
+.docs h4{font:700 1.05rem var(--head);margin:0 0 10px}
+img.doc{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:7px;background:#fff;margin:0 0 14px}
+html{scroll-behavior:auto}
